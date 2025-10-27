@@ -1,0 +1,48 @@
+.body {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #e9565625;
+    padding: 10px;
+}
+
+.header ul li {
+    padding: 10px;
+}
+
+.header .link h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.link {
+    text-decoration: none;
+}
+.active {
+    font-weight: 800;
+    font-size: 25px;
+    color: hsl(315, 84%, 41%);
+}
+.custom-active{
+    color: hsl(263, 89%, 21%);
+}
+
+.body {
+    display: flex;
+    list-style-type: none;
+    width: 500px;
+    justify-content: space-around;
+    margin: auto;
+    /* background-color: #e9565625; */
+}
+
+.college .link{
+    text-decoration: none;
+    font-size: 20px;
+    margin: 10px;
+}
+
