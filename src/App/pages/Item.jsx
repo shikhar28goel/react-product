@@ -38,7 +38,7 @@ const Item = () => {
             {
                 productSelector.length &&  productSelector.map((item)=>(
                     <div className='product-card' key={item.id}>
-                        <img className='product-img' src={item.thumbnail}/>
+                        <img className='product-img' src={item.thumbnail} style={{width:'200px',height:'200px'}}/>
                         <div className='content'>
                             <div className='product-title'>{item.title}</div>
                             <div className='product-description'>{item.brand}</div>

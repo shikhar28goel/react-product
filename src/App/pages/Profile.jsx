@@ -3,63 +3,67 @@ import { act, useReducer } from 'react';
 import './header.css';
 
 
-const empData={
-    name:'',
-    password:'',
-    email:'',
-    city:'',
-    address:''
+const empData = {
+    name: '',
+    password: '',
+    email: '',
+    city: '',
+    address: ''
 }
-const reducer=(data,action)=>{
-    console.log(data,action);  
-    return {...data,[action.type]:action.val}
-}   
+const reducer = (data, action) => {
+    console.log(data, action);
+    return { ...data, [action.type]: action.val }
+}
 
 export default function Profile() {
-    const [state,dispatch]=useReducer(reducer,empData);
-    console.log('state',state);
+    const [state, dispatch] = useReducer(reducer, empData);
+    console.log('state', state);
     return (
-    <div style={{textAlign:'center'}} className="college">
-        <h1>Profile Page Use Reducer</h1>
+        <div className="college">
+            <h1 style={{ fontSize: 24, fontWeight: '600' }}>In Profile Page Use Reducer</h1>
 
-        <input type="text" onChange={(event)=>{
-            dispatch({val:event.target.value,type:'name'})}} placeholder='eneter name'/>
-        <br /><br />
+            <input className="inputfeild" type="text" onChange={(event) => {
+                dispatch({ val: event.target.value, type: 'name' })
+            }} placeholder='Enter Name' />
+            <br /><br />
 
-        <input type="text" onChange={(event)=>{
-            dispatch({val:event.target.value,type:'password'})}} placeholder='eneter password'/>
-        <br /><br />
+            <input className="inputfeild" type="text" onChange={(event) => {
+                dispatch({ val: event.target.value, type: 'password' })
+            }} placeholder='Enter Password' />
+            <br /><br />
 
-        <input type="text" onChange={(event)=>{
-            dispatch({val:event.target.value,type:'email'})}} placeholder='eneter email'/>
-        <br /><br />
+            <input className="inputfeild" type="text" onChange={(event) => {
+                dispatch({ val: event.target.value, type: 'email' })
+            }} placeholder='Enter Email' />
+            <br /><br />
 
-        <input type="text" onChange={(event)=>{
-            dispatch({val:event.target.value,type:'city'})}} placeholder='eneter city'/>
-        <br /><br />
+            <input className="inputfeild" type="text" onChange={(event) => {
+                dispatch({ val: event.target.value, type: 'city' })
+            }} placeholder='Enter City' />
+            <br /><br />
 
-        <input type="text" onChange={(event)=>{
-            dispatch({val:event.target.value,type:'address'})}} placeholder='eneter address'/>
-        <br /><br />
+            <input className="inputfeild" type="text" onChange={(event) => {
+                dispatch({ val: event.target.value, type: 'address' })
+            }} placeholder='Enter address' />
+            <br /><br />
 
-        <ul>
-            <li>Name:{state.name}</li>
-            <li>Password:{state.password}</li>
-            <li>Email:{state.email}</li>
-            <li>City:{state.city}</li>
-            <li>Address:{state.address}</li>
-            
-
-        </ul>
-
-
-
-
-        <button > Add Details </button>
+            {/* <ul style={{justifyContent:'flex-start',backgroundColor:'red',}}> */}
+            <ul>Name:{state.name}</ul>
+            <ul>Password:{state.password}</ul>
+            <ul>Email:{state.email}</ul>
+            <ul>City:{state.city}</ul>
+            <ul>Address:{state.address}</ul>
 
 
-        
-    </div>
+            {/* </ul> */}
+
+
+
+
+            <button > Add Details </button>
+
+
+
+        </div>
     );
-  }
-  
+}

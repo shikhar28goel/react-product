@@ -12,6 +12,9 @@ import UserDetail from "../pages/UserDetail";
 import Profile from "../pages/Profile";
 import Product from "../pages/Product";
 import CartList from "../pages/CartList";
+import Portfolio from "../pages/Portfolio";
+import ProductLogin from "../pages/ProductLogin";
+import ProductSignin from "../pages/ProductSignin";
 
 export default function AppRoutes() {
   return (
@@ -31,12 +34,15 @@ export default function AppRoutes() {
 
         <Route path="/college" element={<College />}>
           <Route index element={<Student />} />
-          <Route path="department" element={<Department />} />
+          <Route path="department" elementPortfolio={<Department />} />
           <Route path="studentdetail" element={<StudentDetail />} />
         </Route>
         
         <Route path="/product" element={<Product />} />
         <Route path="/cartlist" element={<CartList />} />
+        <Route path="/portfolio" element={<Portfolio/>}/>
+        <Route path="/productlogin" element={<ProductLogin/>}/>
+        <Route path="/productsiginin" element={<ProductSignin/>}/>
         
       </Routes>
     </>

@@ -44,6 +44,19 @@ export default function Header() {
                 <h2>Product</h2>
               </NavLink>
             </li>
+
+            <li>
+              <NavLink className="link" to="/portfolio">
+                <h2>Portfolio</h2>
+              </NavLink>
+            </li>
+
+            <li>
+              <NavLink className="link" to="/productlogin">
+                <h2>Login</h2>
+              </NavLink>
+            </li>
+            
           </ul>
         </div>
       </div>
